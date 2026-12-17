@@ -13,6 +13,14 @@ updates:
     schedule:
       interval: "daily"
     directory: "/"
+    groups:
+      minor-patch:
+        applies-to: version-updates
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
 YAML
 
 # Find and sort all docker-compose.yml directories
