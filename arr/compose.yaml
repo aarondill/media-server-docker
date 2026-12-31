@@ -49,7 +49,7 @@ services:
 
   # image used to scan for movies
   radarr:
-    image: linuxserver/radarr:7.0.3
+    image: linuxserver/radarr:7.1.2
     container_name: radarr
     environment:
       <<: *common-env
